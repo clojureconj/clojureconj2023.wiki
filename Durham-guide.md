@@ -3,28 +3,22 @@
 * [Fosters Market](https://www.fostersmarket.com/) 
 * [Guglhupf](https://guglhupf.com/) 
 * [Mad Hatter's Cafe](https://www.madhatterbakeshop.com/) 
-* [Toast](http://toast-fivepoints.com/) 
-* [Ninth Street Bakery](http://ninthstbakery.com/)
-* [Jack Tar and the Colonel's Daughter](http://jacktar-durham.com/) 
+* [Toast](https://toast-fivepoints.com/) 
+* [Ninth Street Bakery](https://ninthstbakery.com/)
+* [Jack Tar and the Colonel's Daughter](https://jacktar-durham.com/) 
 * [Little Waves](https://littlewaves.coffee/) 
-* [Cocoa Cinnamon](http://www.cocoacinnamon.com/) 
+* [Cocoa Cinnamon](https://www.cocoacinnamon.com/) 
 
 ***
 
 **Lunch/Dinner** 
-* [Vin Rouge](http://vinrougerestaurant.com/) - French 
-* [The Boot](http://www.thebootdurham.com/) - Italian 
-* [Nano Taco](http://www.nanataco.com/) 
-* [The Pit](https://www.opentable.com/r/the-pit-durham) - Barbeque 
-* [Q Shack](http://www.theqshackoriginal.com/) - Barbeque
-* [Tyler's Taproom](https://www.tylerstaproom.com/locations/durham/) - American
-* [Gonza Tacos y Tequila](http://durham.gonzatacosytequila.com/) 
-* [Rue Cler](http://www.ruecler-durham.com/) - French 
-* [Pompieri Pizza](http://www.pompieripizza.com/)
+* [Vin Rouge](https://vinrougerestaurant.com/) - French
+* [The Pit](https://www.thepit-durham.com/) - Barbeque 
+* [Q Shack](https://theqshackoriginal.com/) - Barbeque
+* [Pompieri Pizza](https://www.pompieripizza.com/)
 * [Mellow Mushroom](https://mellowmushroom.com/) - Pizza 
-* [M Sushi](http://msushidurham.com/)
-* [Mateo Bar de Tapas](http://mateotapas.com/)
-* [Dame's Chicken and Waffles](http://dameschickenwaffles.com/)
+* [Mateo Bar de Tapas](https://mateotapas.com/)
+* [Dame's Chicken and Waffles](https://dameschickenwaffles.com/)
 * [MKokko](https://www.facebook.com/MkokkoDurham/) - Korean 
 * [Thai @ Main Street](http://thaiatmainstnc.com/) - Thai 
 * [Viceroy](http://www.viceroydurham.com/) 
