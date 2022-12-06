@@ -31,19 +31,23 @@
 * [Goorsha](https://goorshadurham.com/) - Ethiopian
 
 ***
+
 **Dessert**
 * [The Parlour](https://theparlour.co/)
-* [Locopops](http://www.ilovelocopops.com/) 
-* [Goodberry's Frozen Custard](http://www.goodberrys.com/) 
+* [Locopops](https://www.ilovelocopops.com/) 
+* [Goodberry's Frozen Custard](https://www.goodberrys.com/)
+
 ***
-**Food Trucks** - [_View a Map of Durham Food Trucks_](http://www.bullcityfoodtrucks.com/) 
+
+**Food Trucks**
 * [Chirba Chirba Dumplings](https://www.chirbachirba.com/) 
-* [Only Burger](http://onlyburger.com/the-truck/) 
+* [Only Burger](https://onlyburger.com/the-truck/) 
 * [Belgian Waffle Crafters](https://belgianwafflecrafters.com/) 
-* [Sympathy for the Deli](http://www.sympathyforthedeli.com/) 
  
 ***
+
 **Vegan and Vegetarian** 
+
 * [The Refectory Cafe](https://www.therefectorycafe.com/) - An award-winning restaurant featuring options for all diets: vegan, vegetarian, gluten-free, low-carb, low-fat, plant-based, raw and omnivore!
 * [The Palace International](http://www.thepalaceinternational.com/) - A restaurant committed to providing an exceptional dining and social experience to the community through promoting African food, music and culture.​
 * [Zwelis](https://www.zwelis.com/) - African food, full service restaurant, event space, and corporate catering company. 
