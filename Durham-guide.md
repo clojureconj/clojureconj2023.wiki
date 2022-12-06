@@ -78,7 +78,7 @@
 * [Motorco Music Hall ](https://www.motorcomusic.com/) 
 * [Soundpure LLC](https://www.soundpure.com/)
 * [Durham Performing Arts Center](https://www.dpacnc.com/) 
-* [The Blue Note Grill](http://www.thebluenotegrill.com/) - Live music every night 
+* [The Blue Note Grill](https://www.thebluenotegrill.com/) - Live music every night 
 * [Pinhook](https://www.thepinhook.com/)
  
 ***
