@@ -48,20 +48,21 @@
 
 **Vegan and Vegetarian** 
 
-* [The Refectory Cafe](https://www.therefectorycafe.com/) - An award-winning restaurant featuring options for all diets: vegan, vegetarian, gluten-free, low-carb, low-fat, plant-based, raw and omnivore!
-* [The Palace International](http://www.thepalaceinternational.com/) - A restaurant committed to providing an exceptional dining and social experience to the community through promoting African food, music and culture.​
+* [The Refectory Cafe](https://therefectorycafe.com/) - An award-winning restaurant featuring options for all diets: vegan, vegetarian, gluten-free, low-carb, low-fat, plant-based, raw and omnivore!
 * [Zwelis](https://www.zwelis.com/) - African food, full service restaurant, event space, and corporate catering company. 
 * [Sage Vegetarian Cafe](http://places.singleplatform.com/sage-cafe/menu) - Vegetarian dishes based on Persian influences and other world cuisines. 
 
 ***
 **Breweries and Distilleries** 
 * [Fullstream Brewery](https://www.fullsteam.ag/)
-* [Bull City Burger and Brewery](http://www.bullcityburgerandbrewery.com/) 
+* [Bull City Burger and Brewery](https://www.bullcityburgerandbrewery.com/) 
 * [Beer Durham](http://beerdurham.com/) 
-* [Ponysaurus Brewery](http://ponysaurusbrewing.com/) 
+* [Ponysaurus Brewery](https://www.ponysaurusbrewing.com/) 
 
 ***
+
 **Drinks** 
+
 * [Bar Virgile ](http://www.barvirgile.com/menu/) 
 * [Gonza Tacos and Tequila](http://www.gonzatacosytequila.com/) 
 * [The Patio ](http://www.unscriptedhotels.com/dining_en/) - Seasonal rooftop bar and lounge
