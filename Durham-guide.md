@@ -20,15 +20,15 @@
 * [Mateo Bar de Tapas](https://mateotapas.com/)
 * [Dame's Chicken and Waffles](https://dameschickenwaffles.com/)
 * [MKokko](https://www.facebook.com/MkokkoDurham/) - Korean 
-* [Thai @ Main Street](http://thaiatmainstnc.com/) - Thai 
-* [Viceroy](http://www.viceroydurham.com/) 
-* [Pizzeria Toro](http://pizzeriatoro.com/) - English 
-* [Luna](http://lunarotisserie.com/) 
+* [Thai @ Main Street](https://www.thaiatmainstnc.com/) - Thai 
+* [Viceroy](https://www.viceroydurham.com/) 
+* [Pizzeria Toro](https://pizzeriatoro.com/) - English 
+* [Luna](https://www.lunarotisserie.com/location/durham-luna-rotisserie/) 
 * [Copa](https://copadurham.com/) 
-* [Dashi](http://www.dashiramen.com/) - Japanese 
-* [Geer St.](http://geerstreetgarden.com/) 
-* [The Blue Note Grill](http://www.thebluenotegrill.com/) 
-* [Goorsha](https://www.goorshadurham.com) - Ethiopian
+* [Dashi](https://www.dashiramen.com/) - Japanese 
+* [Geer St.](https://geerstreetgarden.com/) 
+* [The Blue Note Grill](https://www.thebluenotegrill.com/) 
+* [Goorsha](https://goorshadurham.com/) - Ethiopian
 
 ***
 **Dessert**
