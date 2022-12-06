@@ -63,17 +63,18 @@
 
 **Drinks** 
 
-* [Bar Virgile ](http://www.barvirgile.com/menu/) 
-* [Gonza Tacos and Tequila](http://www.gonzatacosytequila.com/) 
-* [The Patio ](http://www.unscriptedhotels.com/dining_en/) - Seasonal rooftop bar and lounge
+* [Bar Virgile ](https://www.barvirgile.com/menu/) 
+* [Gonza Tacos and Tequila](https://www.gonzatacosytequila.com/) 
+* [The Patio](https://www.unscriptedhotels.com/dining_en/) - Seasonal rooftop bar and lounge
 * [The Wine Feed](https://thewinefeed.com/) 
-* [Alley Twenty Six ](http://www.alleytwentysix.com/)- Chic Cocktail Bar 
-* [Arcana Bar and Lounge ](http://www.arcanadurham.com/) - Tarot-themed bar for cocktails and events 
-* [Quarter Horse Bar & Arcade](https://quarterhorsearcade.com/wp/)
-* [The Roof at the Durham](https://thedurham.com/roof/) - Rooftop bar on the top of the Durham Hotel. Nice view.
+* [Alley Twenty Six](https://www.alleytwentysix.com/)- Chic Cocktail Bar 
+* [Arcana Bar and Lounge ](https://www.arcanadurham.com/#home) - Tarot-themed bar for cocktails and events 
+* [The Roof at the Durham](https://www.thedurham.com/roof/) - Rooftop bar on the top of the Durham Hotel. Nice view.
 
 ***
+
 **Music** 
+
 * [Motorco Music Hall ](https://www.motorcomusic.com/) 
 * [Soundpure LLC](https://www.soundpure.com/)
 * [Durham Performing Arts Center](https://www.dpacnc.com/) 
