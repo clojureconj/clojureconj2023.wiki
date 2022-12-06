@@ -1,12 +1,12 @@
 **Brunch/Cafes** 
-* [Parker and Otis](http://www.parkerandotis.com/store/) 
+* [Parker and Otis](https://www.parkerandotis.com) 
 * [Fosters Market](https://www.fostersmarket.com/) 
 * [Guglhupf](https://guglhupf.com/) 
 * [Mad Hatter's Cafe](https://www.madhatterbakeshop.com/) 
 * [Toast](http://toast-fivepoints.com/) 
 * [Ninth Street Bakery](http://ninthstbakery.com/)
 * [Jack Tar and the Colonel's Daughter](http://jacktar-durham.com/) 
-* [Beyu](http://beyucaffe.com/) 
+* [Little Waves](https://littlewaves.coffee/) 
 * [Cocoa Cinnamon](http://www.cocoacinnamon.com/) 
 
 ***
