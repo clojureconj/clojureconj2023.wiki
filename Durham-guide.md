@@ -74,6 +74,8 @@
 * [Arcana Bar and Lounge ](https://www.arcanadurham.com/#home) - Tarot-themed bar for cocktails and events 
 * [The Roof at the Durham](https://www.thedurham.com/roof/) - Rooftop bar on the top of the Durham Hotel. Nice view.
 * [Pour Taproom @ Unscripted](https://www.pourtaproomdurham.com/) - Lots of draft beer, serve yourself, pay by the ounce
+* [Kingfisher](https://www.kingfisherdurham.com/) - Cocktails in the basement
+* Kotuku Surf Club - Bar with a good patio
 
 ***
 
@@ -84,6 +86,7 @@
 * [Durham Performing Arts Center](https://www.dpacnc.com/) 
 * [The Blue Note Grill](https://www.thebluenotegrill.com/) - Live music every night 
 * [Pinhook](https://www.thepinhook.com/)
+* [The Fruit](https://www.durhamfruit.com/)
  
 ***
 **Sights**  
