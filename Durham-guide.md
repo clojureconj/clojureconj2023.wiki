@@ -70,7 +70,7 @@
 * [Gonza Tacos and Tequila](https://www.gonzatacosytequila.com/) 
 * [The Patio](https://www.unscriptedhotels.com/dining_en/) - Seasonal rooftop bar and lounge
 * [The Wine Feed](https://thewinefeed.com/) 
-* [Alley Twenty Six](https://www.alleytwentysix.com/)- Chic Cocktail Bar 
+* [Alley Twenty Six](https://www.alleytwentysix.com/)- Chic Cocktail Bar with delicious food
 * [Arcana Bar and Lounge ](https://www.arcanadurham.com/#home) - Tarot-themed bar for cocktails and events 
 * [The Roof at the Durham](https://www.thedurham.com/roof/) - Rooftop bar on the top of the Durham Hotel. Nice view.
 * [Pour Taproom @ Unscripted](https://www.pourtaproomdurham.com/) - Lots of draft beer, serve yourself, pay by the ounce
