@@ -1,4 +1,4 @@
-This wiki page is for suggestions for [Clojure/conj 2019](http://2019.clojure-conj.org/) Board Game Night. 
+This wiki page is for suggestions for [Clojure/conj 2023](http://2023.clojure-conj.org/) Board Game Night. 
 
 * When: Thursday, April 27, 8:00-11:00 pm
 * Where: [Durham Convention Center](https://www.durhamconventioncenter.com/), JR Ballroom C and D
